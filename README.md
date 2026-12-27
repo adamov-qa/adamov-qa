@@ -2,7 +2,7 @@
 
 🎯 **Software QA Engineer** | Manual & Automated Testing (C#, Postman, Docker, CI) | Quality Management Background
 
-With 5+ years of experience as a Lab Technician (including 3 years in a Quality Management role), I transitioned into Software QA and Back-End Test Automation. I completed SoftUni's Software QA Engineer program and a 2-month QA Engineer Internship at iTaskApp (Toronto, Canada).
+With 5 years of experience as a Lab Technician (including 3 years in a Quality Management role), I transitioned into Software QA and Back-End Test Automation. I completed SoftUni's Software QA Engineer program and a 2-month QA Engineer Internship at iTaskApp (Toronto, Canada).
 
 ### 🛠 Tech Stack & Skills
 - **Testing & QA:** Manual Functional, Regression & Integration Testing, Test Planning, Test Cases, Checklists, Bug Reporting
