@@ -1,17 +1,17 @@
 # Hi, I'm Aleksandar Adamov 👋
 
-🎯 Junior QA (Manual) | SoftUni QA student  
-I build QA portfolio projects with test documentation, bug reports and API testing basics.
+🎯 **Software QA Engineer** | Manual & Automated Testing (C#, Postman, Docker, CI) | Quality Management Background
 
-## Skills (in progress)
-- Manual Testing: test design, test cases, checklists, exploratory testing
-- Bug Reporting: clear steps, expected vs actual, severity/priority
-- API Basics: Postman (learning)
-- Tools: Git, GitHub
+With 5+ years of experience as a Lab Technician (including 3 years in a Quality Management role), I transitioned into Software QA and Back-End Test Automation. I completed SoftUni's Software QA Engineer program and a 2-month QA Engineer Internship at iTaskApp (Toronto, Canada).
 
-## Portfolio (coming soon)
-- QA Manual Portfolio
-- API Testing (Postman)
+### 🛠 Tech Stack & Skills
+- **Testing & QA:** Manual Functional, Regression & Integration Testing, Test Planning, Test Cases, Checklists, Bug Reporting
+- **API & Back-End Testing:** Postman
+- **Test Automation:** C#
+- **Tools & Workflow:** JIRA, Agile/Scrum, Git, GitHub
+- **DevOps & Infrastructure:** Docker, CI fundamentals, System Administration & Networking
+- **AI:** AI-Assisted Testing fundamentals
 
-## Contact
-- LinkedIn: https://www.linkedin.com/in/aleksandar-adamov-884255372
+### 📫 Contact
+- **Email:** aleksandar.adamov.qa@gmail.com
+- **LinkedIn:** [linkedin.com/in/aleksandar-adamov-884255372](https://www.linkedin.com/in/aleksandar-adamov-884255372)
